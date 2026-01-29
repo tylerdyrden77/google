@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.tylerdurden.soundcloudstudio",
+  "appName": "Tyler Durden SoundCloud Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

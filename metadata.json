@@ -1,0 +1,5 @@
+{
+  "name": "Tyler Durden SoundCloud Studio",
+  "description": "A Windows 10 style mastering suite tailored for SoundCloud standards. Features precise filtering, LUFS targeting, and True Peak limiting.",
+  "requestFramePermissions": []
+}
